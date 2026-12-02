@@ -2,7 +2,7 @@
 
 **Automated daily portfolio tracking based on [Market Scientist Screener](https://www.screener.in/screens/336269/market-scientist/)**
 
-Last Updated: **2026-11-30 23:29:56 IST**
+Last Updated: **2026-12-02 08:07:19 IST**
 
 ---
 
